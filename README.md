@@ -1,5 +1,13 @@
 # Rethinking the Role of PCA
 
+> **Research and an interactive application for exploring anomalies through PCA reconstruction error.**
+
+[Live application](https://pca-anomaly.vercel.app/) · [Research experiment](#research-experiment) · [Application](#web-application--pca) · [Local setup](#run-locally)
+
+The repository separates its notebook-based research from P.C.A., a web application for uploading CSV data and exploring anomaly scores. The application demonstrates the method; its results should be interpreted in the context of the dataset and selected threshold.
+
+**Stack:** Python · scikit-learn · FastAPI · React · Three.js · Jupyter
+
 **It is a better anomaly detector than you might think.**
 
 Cross-domain research on PCA-based anomaly detection (Q-statistic / SPE), paired with **P.C.A. — Peculiarity Catching Agent**, an interactive web app that puts the same idea in practitioners' hands.
